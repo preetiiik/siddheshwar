@@ -26,3 +26,4 @@
 .sv-page .sv-photo-hero { min-height:100svh; height:auto; max-height:none; }
 
 .sv-page .sv-photo-hero { min-height:65svh; }
+.auto-app-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:24px 0}.auto-app-features li{display:flex;align-items:center;gap:8px;color:var(--brand-navy);font-size:13px;line-height:1.35}.auto-app-features svg{flex-shrink:0}@media(max-width:480px){.auto-app-features{grid-template-columns:repeat(2,minmax(0,1fr))}}

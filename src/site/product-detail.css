@@ -36,6 +36,8 @@
 .dp-heading { text-align:center; max-width:840px; margin:0 auto 32px; }
 .dp-feature-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
 .dp-feature-grid>div { display:flex; gap:20px; padding:28px; border:1px solid var(--brand-line); border-radius:14px; background:var(--brand-white); }
+.dp-feature-grid--aura>div:last-child { grid-column:1 / -1; }
+@media(min-width:701px) { .dp-feature-grid--fibonacci { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 .dp-feature-grid svg { flex-shrink:0; color:var(--brand-navy); }.dp-feature-grid h3 { font-size:19px; }.dp-feature-grid p { margin-top:10px; font-size:14px; line-height:1.8; color:var(--brand-secondary); }
 .dp-content-pending { max-width:780px; margin:auto; text-align:center; padding:28px; background:var(--brand-white); border:1px solid var(--brand-line); border-radius:12px; }
 .dp-content-pending p { font-size:14px; line-height:1.8; color:var(--brand-secondary); }.dp-content-pending a { display:inline-flex; gap:10px; align-items:center; font-size:12px; color:var(--brand-navy); margin-top:16px; }

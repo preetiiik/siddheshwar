@@ -6,12 +6,12 @@
     "title": "Lighting That Adapts to Your Lifestyle",
     "intro": "Create the perfect atmosphere with intelligent lighting designed around your everyday moments.",
     "overviewTitle": "A Better Way to Experience Light",
-    "overview": "Transform your interiors with thoughtfully designed lighting systems that bring together ambience, convenience and intelligent control.",
+    "overview": "Enhance your indoor and outdoor spaces with smart lighting solutions that combine comfort, style and intelligent control.",
     "featureTitle": "Lighting Beyond Illumination",
     "features": [
-      "Personalised lighting scenes",
-      "Intelligent brightness adjustment",
-      "Ambient and accent lighting"
+      "Personalised comfort",
+      "Effortless lighting control",
+      "Enhanced ambience"
     ],
     "capabilityTitle": "Everything Your Lighting Can Do",
     "capabilities": [
@@ -21,19 +21,19 @@
       ],
       [
         "Automated brightness",
-        "Adjust lighting levels based on configured preferences."
+        "Automatically adjust brightness based on your preferences."
       ],
       [
         "Ambient lighting",
-        "Set the atmosphere with layered lighting experiences."
+        "Create the perfect mood with different lighting combinations."
       ],
       [
         "Scheduled lighting",
-        "Configure lighting routines for different times of the day."
+        "Schedule your lights to turn on and off at preferred times."
       ],
       [
         "Centralised control",
-        "Manage connected lights through supported interfaces."
+        "Control compatible lights from a single interface."
       ],
       [
         "Integrated automation",
@@ -62,10 +62,10 @@
     "showcaseTitle": "Light That Shapes Every Space",
     "applicationsTitle": "Designed for Every Environment",
     "applications": [
-      "Luxury residences",
-      "Apartments and villas",
-      "Hotels and hospitality spaces",
-      "Offices and commercial interiors"
+      "Independent homes and villas",
+      "Apartments and residential complexes",
+      "Hotels and resorts",
+      "Offices and commercial spaces"
     ],
     "ctaTitle": "Let Your Space Set the Mood",
     "ctaDescription": "Discover intelligent lighting solutions designed to complement your interiors and lifestyle.",
@@ -167,20 +167,20 @@
     "slug": "security-solutions",
     "name": "Smart Security & Video Door Phone",
     "label": "SMART SECURITY SOLUTIONS",
-    "title": "Confidence Begins at Your Door",
-    "intro": "Protect your property with intelligent security solutions that keep you connected, informed and in control.",
+    "title": "Smart Security for a Safer, Connected Space",
+    "intro": "Monitor your property, manage access and communicate with visitors through integrated smart security solutions.",
     "overviewTitle": "Protection Designed Around Your Space",
-    "overview": "Build a more secure environment with connected surveillance, smart access systems and intelligent monitoring solutions for your home or workplace.",
+    "overview": "Enhance your property?s security with smart door locks, video door phones, surveillance cameras and connected monitoring systems.",
     "featureTitle": "Protection That Keeps You Connected",
     "features": [
-      "Intelligent intrusion detection",
-      "Connected video surveillance",
-      "Smart visitor management"
+      "Stay informed about security events",
+      "Monitor your property remotely",
+      "Identify and communicate with visitors"
     ],
-    "capabilityTitle": "Complete Protection for Your Property",
+    "capabilityTitle": "Integrated Security for Your Property",
     "capabilities": [
       [
-        "Intrusion protection",
+        "Intrusion detection",
         "Detect unexpected activity through connected sensors."
       ],
       [
@@ -188,7 +188,7 @@
         "Monitor indoor and outdoor spaces using compatible cameras."
       ],
       [
-        "Fire and life safety",
+        "Smoke and heat detection",
         "Integrate supported smoke, heat and safety detection devices."
       ],
       [
@@ -196,11 +196,11 @@
         "View and communicate with visitors at your entrance."
       ],
       [
-        "Access management",
+        "Smart access control",
         "Manage entry through compatible access-control systems."
       ],
       [
-        "Mobile connectivity",
+        "Remote monitoring and alerts",
         "Receive supported alerts and monitor security status remotely."
       ]
     ],
@@ -249,40 +249,40 @@
     "slug": "climate-hvac-automation",
     "name": "Smart Climate Control",
     "label": "SMART CLIMATE CONTROL",
-    "title": "Comfort That Understands Your Space",
-    "intro": "Create a comfortable indoor environment with intelligent temperature management and automated climate experiences.",
+    "title": "Intelligent Climate Control for Everyday Comfort",
+    "intro": "Experience personalised comfort with smart temperature control, automated schedules and integrated climate management.",
     "overviewTitle": "Personalised Comfort, Made Effortless",
-    "overview": "Manage your indoor climate through connected thermostats and intelligent controls that adapt to your preferences and complement your lifestyle.",
+    "overview": "Manage compatible air conditioning, heating and temperature settings through intelligent climate control systems designed around your lifestyle.",
     "featureTitle": "Comfort in Every Degree",
     "features": [
-      "Intelligent temperature management",
-      "Automated climate scheduling",
-      "Integrated comfort scenes"
+      "Personalised Comfort",
+      "Convenient Temperature Control",
+      "Energy-Efficient Climate Management"
     ],
     "capabilityTitle": "Climate Control Designed Around You",
     "capabilities": [
       [
-        "Temperature regulation",
+        "Smart Temperature Control",
         "Set and maintain preferred indoor temperatures."
       ],
       [
-        "Scheduled adjustments",
+        "Automated Climate Scheduling",
         "Configure climate preferences for different times."
       ],
       [
-        "Scene integration",
+        "Personalised Climate Scenes",
         "Coordinate temperature with compatible lighting and curtain scenes."
       ],
       [
-        "Away mode",
+        "Energy-Saving Away Mode",
         "Configure climate settings for periods when the property is unoccupied."
       ],
       [
-        "Centralised control",
+        "Centralised Climate Control",
         "Manage compatible climate systems through connected interfaces."
       ],
       [
-        "Smart integration",
+        "Home Automation Integration",
         "Connect supported thermostats and climate controllers with wider automation systems."
       ]
     ],
@@ -331,60 +331,60 @@
     "slug": "smart-entertainment",
     "name": "Smart Entertainment",
     "label": "CONNECTED ENTERTAINMENT",
-    "title": "Entertainment Beyond Expectations",
-    "intro": "Bring music, media and immersive experiences together with seamlessly connected entertainment solutions.",
-    "overviewTitle": "Every Moment Deserves a Better Experience",
-    "overview": "Enhance your living spaces with integrated audio and entertainment systems that create the perfect atmosphere for relaxation, gatherings and everyday enjoyment.",
+    "title": "Immersive Entertainment. Seamless Control.",
+    "intro": "Experience immersive home theatre, multi-room audio and smart media control through an integrated entertainment system.",
+    "overviewTitle": "A Smarter Way to Experience Entertainment",
+    "overview": "Transform your space with integrated home theatre, multi-room audio and intelligent media control for movies, music and everyday entertainment.",
     "featureTitle": "Entertainment That Moves with You",
     "features": [
-      "Multi-room audio experiences",
-      "Centralised media control",
-      "Personalised entertainment scenes"
+      "Enjoy Music Across Multiple Rooms",
+      "Control Entertainment from One Interface",
+      "Create Your Preferred Entertainment Atmosphere"
     ],
     "capabilityTitle": "An Immersive Entertainment Experience",
     "capabilities": [
       [
-        "Multi-room audio",
-        "Enjoy connected audio experiences across compatible rooms."
+        "Independent Room Audio Control",
+        "Choose the audio source and volume independently in each compatible room."
       ],
       [
         "Centralised media control",
         "Manage supported entertainment devices through unified interfaces."
       ],
       [
-        "Audio distribution",
-        "Configure audio across selected living spaces."
+        "Centralised Audio Distribution",
+        "Distribute audio from central sources to speakers in selected rooms."
       ],
       [
-        "Scene-based entertainment",
-        "Coordinate media with lighting and ambience."
+        "Personalised Entertainment Scenes",
+        "Combine compatible media and lighting settings for movies, music or other activities."
       ],
       [
         "Home theatre integration",
         "Create immersive entertainment environments."
       ],
       [
-        "Smart system integration",
-        "Connect entertainment with compatible home automation systems."
+        "Home Automation Integration",
+        "Connect compatible entertainment devices with wider home automation controls and scenes."
       ]
     ],
-    "processTitle": "Bringing Every Experience Together",
+    "processTitle": "How Smart Entertainment Works",
     "steps": [
       [
         "CONNECT",
-        "Integrate compatible audio and media devices."
+        "Integrate compatible audio, video and media devices."
       ],
       [
         "CONFIGURE",
-        "Set up rooms, sources and entertainment preferences."
+        "Set up room-wise audio and entertainment preferences."
       ],
       [
         "COORDINATE",
-        "Connect entertainment with selected automation scenes."
+        "Synchronise entertainment with lighting and automation scenes."
       ],
       [
         "EXPERIENCE",
-        "Enjoy seamless entertainment across your space."
+        "Enjoy personalised entertainment through a unified control interface."
       ]
     ],
     "showcaseTitle": "Designed for Every Entertainment Moment",
@@ -414,14 +414,14 @@
     "name": "Complete Home Automation",
     "label": "COMPLETE HOME AUTOMATION",
     "title": "One Connected Home. Endless Possibilities.",
-    "intro": "Bring every intelligent system together for a home that responds effortlessly to the way you live.",
+    "intro": "Control your lighting, curtains, climate, security and entertainment through one integrated smart home automation system.",
     "overviewTitle": "Your Entire Home, Working in Harmony",
-    "overview": "Experience connected living through the integration of lighting, climate, curtains, entertainment and security, all designed to work together through intelligent automation.",
+    "overview": "Simplify everyday living with centralised control and personalised automation routines designed around your comfort, convenience and lifestyle.",
     "featureTitle": "A More Connected Way to Live",
     "features": [
-      "Unified smart home control",
-      "Cross-system automation",
-      "Personalised lifestyle experiences"
+      "Centralised Home Control",
+      "Seamless System Integration",
+      "Personalised Daily Routines"
     ],
     "capabilityTitle": "Everything Connected. Everything in Sync.",
     "capabilities": [
@@ -435,11 +435,11 @@
       ],
       [
         "Automated curtains",
-        "Coordinate window treatments with daily routines."
+        "Automate curtain opening and closing according to your daily schedule."
       ],
       [
         "Climate management",
-        "Manage connected temperature settings."
+        "Set and manage your preferred indoor temperature."
       ],
       [
         "Smart security",
@@ -447,18 +447,18 @@
       ],
       [
         "Entertainment integration",
-        "Bring connected audio and media into your automation ecosystem."
+        "Manage connected audio, video and entertainment devices through a single interface."
       ]
     ],
-    "processTitle": "From Individual Systems to One Smart Experience",
+    "processTitle": "How Complete Home Automation Works",
     "steps": [
       [
         "CONNECT",
-        "Bring compatible smart devices into one ecosystem."
+        "Connect compatible smart devices to the automation network."
       ],
       [
         "INTEGRATE",
-        "Configure communication between supported systems."
+        "Enable communication between lighting, curtains, climate, security and entertainment systems."
       ],
       [
         "AUTOMATE",
@@ -466,7 +466,7 @@
       ],
       [
         "CONTROL",
-        "Experience convenient, unified control of your property."
+        "Manage connected systems through compatible control panels or mobile applications."
       ]
     ],
     "showcaseTitle": "A Home That Works as One",
@@ -475,7 +475,7 @@
       "Luxury villas and independent homes",
       "Premium apartments",
       "Gated residential communities",
-      "High-end residential and hospitality projects"
+      "Hotels & Hospitality Spaces"
     ],
     "ctaTitle": "Your Smarter Home Starts Here",
     "ctaDescription": "Discover how connected technology can transform your space into a more comfortable, convenient and intelligent environment.",

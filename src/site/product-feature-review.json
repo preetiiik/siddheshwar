@@ -99,25 +99,25 @@
     "verifiedFeatures": [
       {
         "title": "Mechanical Lever Control",
-        "description": "Operate functions using distinctive up-and-down levers.",
+        "description": "Push the levers up or down to operate configured functions.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/chopin"
       },
       {
         "title": "Elegant Architectural Design",
-        "description": "A sophisticated alternative to traditional wall switches.",
+        "description": "Choose one- or two-gang configurations to suit your wall layout.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/chopin"
       },
       {
         "title": "Multi-Function Control",
-        "description": "Operate configured home functions through its lever interface.",
+        "description": "Control compatible lighting, curtains and music from the same interface.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/chopin"
       },
       {
         "title": "Premium Material Finishes",
-        "description": "Designed to complement high-end interiors.",
+        "description": "Choose from a selection of finishes to complement your interior.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/chopin"
       }
@@ -157,31 +157,31 @@
     "verifiedFeatures": [
       {
         "title": "Touch-Sensitive Interface",
-        "description": "Control functions through a minimalist touch surface.",
+        "description": "Use the touch-sensitive keypad and multitouch functions to operate configured controls.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/deseo"
       },
       {
         "title": "Room Climate Control",
-        "description": "Adjust temperature settings with an integrated thermostat.",
+        "description": "The integrated temperature sensor and thermostat logic support climate management.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/deseo"
       },
       {
         "title": "Multi-Function Operation",
-        "description": "Access other configured room functions.",
+        "description": "Access compatible lighting and music controls alongside climate functions.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/deseo"
       },
       {
         "title": "Minimalist Display",
-        "description": "Combines visual information with a discreet wall interface.",
+        "description": "A multicolour OLED display presents information on the wall interface.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/deseo"
       },
       {
         "title": "Integrated Home Control",
-        "description": "Works within compatible smart-home configurations.",
+        "description": "Connect with compatible KNX and Crestron systems.",
         "verificationStatus": "verified",
         "source": "https://www.basalte.be/en/product/deseo"
       }
@@ -329,6 +329,38 @@
     ],
     "reviewNotes": [
       "REVIEW EXACT VARIANT"
+    ],
+    "verifiedFeatures": [
+      {
+        "title": "Lighting Control",
+        "description": "Convenient control of connected lighting.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_Productlist_EN.pdf"
+      },
+      {
+        "title": "Blinds Control",
+        "description": "Operate compatible motorised blinds.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_Productlist_EN.pdf"
+      },
+      {
+        "title": "Scene Control",
+        "description": "Activate configured automation scenes.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_Productlist_EN.pdf"
+      },
+      {
+        "title": "LED Status Indicators",
+        "description": "Status LEDs provide visual feedback for configured functions; availability depends on the variant.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_Productlist_EN.pdf"
+      },
+      {
+        "title": "Customisable Button Functions",
+        "description": "Configure button functions to suit your requirements.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_Productlist_EN.pdf"
+      }
     ]
   },
   "approved-mdt-glass-pushbutton-ii": {
@@ -371,7 +403,45 @@
         "verificationStatus": "needs_review"
       }
     ],
-    "reviewNotes": []
+    "reviewNotes": [],
+    "verifiedFeatures": [
+      {
+        "title": "Elegant Glass Interface",
+        "description": "Glass-front design for modern interiors.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/download/MDT_TM_BE_01_Glass_Push_Button_II_Smart_86_R20.pdf"
+      },
+      {
+        "title": "Lighting Control",
+        "description": "Convenient control of connected lighting.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/download/MDT_TM_BE_01_Glass_Push_Button_II_Smart_86_R20.pdf"
+      },
+      {
+        "title": "Blinds Control",
+        "description": "Operate compatible motorised blinds.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/download/MDT_TM_BE_01_Glass_Push_Button_II_Smart_86_R20.pdf"
+      },
+      {
+        "title": "Scene Control",
+        "description": "Activate configured home automation scenes.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/download/MDT_TM_BE_01_Glass_Push_Button_II_Smart_86_R20.pdf"
+      },
+      {
+        "title": "Status Indicators",
+        "description": "Visual feedback for configured functions; display and LED options depend on the variant.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/download/MDT_TM_BE_01_Glass_Push_Button_II_Smart_86_R20.pdf"
+      },
+      {
+        "title": "Customisable Controls",
+        "description": "Configure button functions according to your requirements.",
+        "verificationStatus": "verified",
+        "source": "https://www.mdt.de/download/MDT_TM_BE_01_Glass_Push_Button_II_Smart_86_R20.pdf"
+      }
+    ]
   },
   "approved-moorgen-2-fold-metal-pushbutton-cover": {
     "sourceName": "MOORGEN 2-FOLD METAL PUSHBUTTON COVER",
@@ -474,6 +544,44 @@
     ],
     "reviewNotes": [
       "REVIEW EXACT VARIANT"
+    ],
+    "verifiedFeatures": [
+      {
+        "title": "Six-Key Interface",
+        "description": "Convenient access to configured home functions.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "KNX Integration",
+        "description": "Integration with compatible KNX automation systems.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "Lighting Control",
+        "description": "Operate compatible connected lighting.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "Customisable Functions",
+        "description": "Configure buttons according to automation requirements.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "Scene Control",
+        "description": "Activate configured home automation scenes.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "Elegant Silver Finish",
+        "description": "A silver finish suited to modern interiors.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      }
     ]
   },
   "approved-schneider-electric-unica-knx-thermostat-8-key-metallic-silver": {
@@ -508,6 +616,44 @@
     ],
     "reviewNotes": [
       "REVIEW EXACT VARIANT"
+    ],
+    "verifiedFeatures": [
+      {
+        "title": "Temperature Control",
+        "description": "Adjust indoor temperature for personalised comfort.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "Digital Display",
+        "description": "View temperature and climate settings.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "Eight-Key Interface",
+        "description": "Convenient access to configured home functions.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "KNX Integration",
+        "description": "Integration with compatible KNX automation systems.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "Multi-Function Control",
+        "description": "Manage supported lighting, blinds and climate functions according to configuration.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      },
+      {
+        "title": "Metallic Silver Finish",
+        "description": "An elegant finish suited to modern interiors.",
+        "verificationStatus": "verified",
+        "source": "https://download.se.com/files?p_Doc_Ref=LSB02779_EN_KNX_Online&p_File_Name=LSB02779_EN_KNX_Catalogue_2025-10.pdf&p_enDocType=Catalog"
+      }
     ]
   },
   "approved-theben-ionprime-pbknx": {
