@@ -1,0 +1,574 @@
+{
+  "approved-moorgen-m18-series-smart-remote-control": [
+    {
+      "title": "Rotary interface",
+      "description": "Adjust compatible devices using the rotary control."
+    },
+    {
+      "title": "Lighting adjustment",
+      "description": "Fine-tune supported lighting settings."
+    },
+    {
+      "title": "Touch functions",
+      "description": "Select configured functions with a touch."
+    },
+    {
+      "title": "Scene activation",
+      "description": "Use a double-tap for a configured scene."
+    },
+    {
+      "title": "Wireless operation",
+      "description": "Control compatible devices from the remote."
+    }
+  ],
+  "approved-moorgen-m50-series-8-key-smart-remote-control": [
+    {
+      "title": "Eight-key interface",
+      "description": "Access configured controls through eight keys."
+    },
+    {
+      "title": "Device operation",
+      "description": "Control compatible smart-home devices."
+    },
+    {
+      "title": "Scene access",
+      "description": "Select configured scenes from the remote."
+    },
+    {
+      "title": "Handheld design",
+      "description": "Keep everyday controls close at hand."
+    },
+    {
+      "title": "Personalised controls",
+      "description": "Configure supported functions for your routines."
+    }
+  ],
+  "approved-moorgen-m56-series-4-key-rotary-smart-remote-control": [
+    {
+      "title": "Four-key interface",
+      "description": "Select configured functions using the four keys."
+    },
+    {
+      "title": "Rotary adjustment",
+      "description": "Turn the control to adjust supported settings."
+    },
+    {
+      "title": "Lighting control",
+      "description": "Adjust compatible lighting."
+    },
+    {
+      "title": "Colour adjustment",
+      "description": "Control supported lighting colours and temperature."
+    },
+    {
+      "title": "Audio adjustment",
+      "description": "Adjust volume where supported by the system."
+    }
+  ],
+  "approved-moorgen-m78-series-crystal-rotary-smart-remote-control": [
+    {
+      "title": "Crystal-inspired design",
+      "description": "A distinctive finish for a handheld remote."
+    },
+    {
+      "title": "Rotary interaction",
+      "description": "Adjust supported functions using the rotary control."
+    },
+    {
+      "title": "Screen navigation",
+      "description": "Navigate available controls through the interface."
+    },
+    {
+      "title": "Device control",
+      "description": "Access compatible lighting and room functions."
+    },
+    {
+      "title": "Personalised interface",
+      "description": "Choose available controls to suit your setup."
+    }
+  ],
+  "approved-moorgen-knx-smart-touch-s10": [
+    {
+      "title": "Touch interface",
+      "description": "Access room controls through a touchscreen."
+    },
+    {
+      "title": "KNX room control",
+      "description": "Use with a compatible KNX installation."
+    },
+    {
+      "title": "Lighting access",
+      "description": "Operate configured lighting controls."
+    },
+    {
+      "title": "Scene access",
+      "description": "Select compatible automation scenes."
+    },
+    {
+      "title": "Centralised interface",
+      "description": "Bring supported room functions together."
+    }
+  ],
+  "approved-somfy-glydea-ultra-35e-rts-mic": [
+    {
+      "title": "Motorised curtains",
+      "description": "Automate compatible curtain movement."
+    },
+    {
+      "title": "RTS control",
+      "description": "Operate with compatible RTS controls."
+    },
+    {
+      "title": "Quiet operation",
+      "description": "Designed for smooth curtain movement."
+    },
+    {
+      "title": "Adjustable movement",
+      "description": "Configure supported curtain movement settings."
+    },
+    {
+      "title": "Curtain integration",
+      "description": "Use with a suitable curtain track and installation."
+    }
+  ],
+  "approved-somfy-designo-35-wt": [
+    {
+      "title": "Motorised shading",
+      "description": "Operate a compatible window covering."
+    },
+    {
+      "title": "Wired control",
+      "description": "Connect to a suitable wired control installation."
+    },
+    {
+      "title": "Opening and closing",
+      "description": "Control the movement of a compatible covering."
+    },
+    {
+      "title": "Automation support",
+      "description": "Integrate with compatible control equipment."
+    },
+    {
+      "title": "Installation flexibility",
+      "description": "Select a suitable application and mechanism."
+    }
+  ],
+  "approved-mdt-jal-shutter-actuator": [
+    {
+      "title": "Shutter automation",
+      "description": "Control compatible motorised shutters and blinds."
+    },
+    {
+      "title": "Independent operation",
+      "description": "Configure connected outputs for separate coverings."
+    },
+    {
+      "title": "Movement control",
+      "description": "Manage opening and closing through configured controls."
+    },
+    {
+      "title": "Slat adjustment",
+      "description": "Adjust compatible blind slats."
+    },
+    {
+      "title": "KNX integration",
+      "description": "Connect to a compatible KNX installation."
+    }
+  ],
+  "approved-mdt-akd-320v-dimming-actuator": [
+    {
+      "title": "Lighting dimming",
+      "description": "Dim compatible connected lighting."
+    },
+    {
+      "title": "Brightness control",
+      "description": "Adjust lighting levels through configured controls."
+    },
+    {
+      "title": "Timed operation",
+      "description": "Use supported timing functions in the installation."
+    },
+    {
+      "title": "Smooth transitions",
+      "description": "Configure supported dimming behaviour."
+    },
+    {
+      "title": "KNX integration",
+      "description": "Connect to a compatible KNX system."
+    }
+  ],
+  "approved-mdt-dali-control-pro-64-gateway": [
+    {
+      "title": "DALI gateway",
+      "description": "Connect compatible DALI lighting equipment to KNX."
+    },
+    {
+      "title": "Lighting groups",
+      "description": "Organise compatible lights into configured groups."
+    },
+    {
+      "title": "Dimming control",
+      "description": "Adjust supported lighting levels."
+    },
+    {
+      "title": "Colour control",
+      "description": "Manage supported colour and white-light settings."
+    },
+    {
+      "title": "Commissioning tools",
+      "description": "Configure the installation using supported tools."
+    }
+  ],
+  "approved-mdt-aurelio": [
+    {
+      "title": "Touchscreen control",
+      "description": "Access configured functions from a touch interface."
+    },
+    {
+      "title": "Room controls",
+      "description": "Manage compatible lighting and shading."
+    },
+    {
+      "title": "Climate interface",
+      "description": "Access supported room temperature controls."
+    },
+    {
+      "title": "Custom layouts",
+      "description": "Arrange available interface functions to suit the space."
+    },
+    {
+      "title": "KNX integration",
+      "description": "Use with a compatible KNX installation."
+    }
+  ],
+  "approved-mdt-glass-pushbutton-plus": [
+    {
+      "title": "Glass interface",
+      "description": "Use a wall-mounted glass control surface."
+    },
+    {
+      "title": "Configurable buttons",
+      "description": "Assign supported functions to controls."
+    },
+    {
+      "title": "Lighting operation",
+      "description": "Control compatible connected lighting."
+    },
+    {
+      "title": "Shading operation",
+      "description": "Operate compatible shutters and blinds."
+    },
+    {
+      "title": "Status indication",
+      "description": "View configured feedback where supported."
+    }
+  ],
+  "approved-mdt-glass-room-temperature-controller": [
+    {
+      "title": "Room temperature",
+      "description": "Access configured temperature controls."
+    },
+    {
+      "title": "Glass interface",
+      "description": "Use a wall-mounted glass control surface."
+    },
+    {
+      "title": "Climate settings",
+      "description": "Adjust supported heating and cooling settings."
+    },
+    {
+      "title": "Display information",
+      "description": "View available room information."
+    },
+    {
+      "title": "KNX integration",
+      "description": "Connect to a compatible KNX installation."
+    }
+  ],
+  "approved-akubela-compact-rotary-control-panel": [
+    {
+      "title": "Compact design",
+      "description": "A space-conscious control panel."
+    },
+    {
+      "title": "Rotary interaction",
+      "description": "Adjust supported settings with a rotary control."
+    },
+    {
+      "title": "Room operation",
+      "description": "Access compatible smart-home functions."
+    },
+    {
+      "title": "Lighting access",
+      "description": "Control supported lighting settings."
+    },
+    {
+      "title": "Scene access",
+      "description": "Select configured scenes where supported."
+    }
+  ],
+  "approved-akubela-desktop-smart-control-panel": [
+    {
+      "title": "Desktop interface",
+      "description": "Keep supported controls within reach."
+    },
+    {
+      "title": "Device management",
+      "description": "Access compatible smart-home devices."
+    },
+    {
+      "title": "Room functions",
+      "description": "Operate configured room controls."
+    },
+    {
+      "title": "Central access",
+      "description": "Bring available functions into one interface."
+    },
+    {
+      "title": "Modern design",
+      "description": "A desktop-friendly control format."
+    }
+  ],
+  "approved-akubela-premium-central-control-panel": [
+    {
+      "title": "Central control",
+      "description": "Access compatible smart-home functions."
+    },
+    {
+      "title": "Interactive interface",
+      "description": "Navigate available room controls."
+    },
+    {
+      "title": "Lighting access",
+      "description": "Operate supported lighting."
+    },
+    {
+      "title": "Climate access",
+      "description": "Adjust compatible climate settings."
+    },
+    {
+      "title": "Scene management",
+      "description": "Access configured routines where supported."
+    }
+  ],
+  "approved-akubela-premium-rotary-control-panel": [
+    {
+      "title": "Rotary interaction",
+      "description": "Adjust supported settings with a rotary control."
+    },
+    {
+      "title": "Lighting access",
+      "description": "Operate compatible lighting controls."
+    },
+    {
+      "title": "Scene selection",
+      "description": "Access configured scenes where supported."
+    },
+    {
+      "title": "Room control",
+      "description": "Manage compatible room functions."
+    },
+    {
+      "title": "Modern finish",
+      "description": "A refined interface for contemporary spaces."
+    }
+  ],
+  "approved-akubela-touchscreen-keypad-panel": [
+    {
+      "title": "Touch interface",
+      "description": "Access available controls through a touchscreen."
+    },
+    {
+      "title": "Room access",
+      "description": "Operate supported room functions."
+    },
+    {
+      "title": "Lighting control",
+      "description": "Manage compatible lighting settings."
+    },
+    {
+      "title": "Scene operation",
+      "description": "Select configured automation scenes."
+    },
+    {
+      "title": "Wall-mounted design",
+      "description": "Keep controls accessible within the room."
+    }
+  ],
+  "approved-basalte-ellie": [
+    {
+      "title": "Touch display",
+      "description": "Access Basalte Home through a 5.5-inch touchscreen."
+    },
+    {
+      "title": "Home control",
+      "description": "Manage supported connected-home functions."
+    },
+    {
+      "title": "Door communication",
+      "description": "Communicate with compatible door stations."
+    },
+    {
+      "title": "Intercom",
+      "description": "Connect with supported room communication."
+    },
+    {
+      "title": "Minimalist design",
+      "description": "A wall-mounted interface for modern interiors."
+    }
+  ],
+  "approved-onetouch-ip-video-door-phone": [
+    {
+      "title": "Visitor viewing",
+      "description": "View visitors through the compatible door-phone system."
+    },
+    {
+      "title": "Two-way communication",
+      "description": "Speak with visitors at the entrance."
+    },
+    {
+      "title": "Entry management",
+      "description": "Manage access where supported by the installation."
+    },
+    {
+      "title": "Connected entry",
+      "description": "Use within a compatible entry system."
+    },
+    {
+      "title": "Indoor interface",
+      "description": "Access available visitor controls from the indoor unit."
+    }
+  ],
+  "approved-onetouch-video-door-phone-kit": [
+    {
+      "title": "Door-phone system",
+      "description": "Combine compatible indoor and outdoor units."
+    },
+    {
+      "title": "Visitor viewing",
+      "description": "Identify visitors through the video interface."
+    },
+    {
+      "title": "Two-way communication",
+      "description": "Speak with visitors at the entrance."
+    },
+    {
+      "title": "Entry management",
+      "description": "Manage compatible access functions."
+    },
+    {
+      "title": "Coordinated installation",
+      "description": "Plan indoor and outdoor units together."
+    }
+  ],
+  "approved-onetouch-ot-630-smart-door-lock": [
+    {
+      "title": "Smart access",
+      "description": "Access the door using supported credentials."
+    },
+    {
+      "title": "Lock operation",
+      "description": "Manage entry through the installed lock."
+    },
+    {
+      "title": "User access",
+      "description": "Configure available credentials for users."
+    },
+    {
+      "title": "Security functions",
+      "description": "Use supported lock alerts and protections."
+    },
+    {
+      "title": "Connected options",
+      "description": "Access remote functions where the selected model supports them."
+    }
+  ],
+  "approved-onetouch-ot-630-pro-smart-door-lock": [
+    {
+      "title": "Smart access",
+      "description": "Use the authentication options supported by the selected model."
+    },
+    {
+      "title": "Visitor functions",
+      "description": "Access compatible visitor features."
+    },
+    {
+      "title": "User management",
+      "description": "Manage supported entry credentials."
+    },
+    {
+      "title": "Security alerts",
+      "description": "Use available lock alerts and protections."
+    },
+    {
+      "title": "Connected access",
+      "description": "Use app features where supported by the installation."
+    }
+  ],
+  "approved-onetouch-digital-door-lock-ot-630": [
+    {
+      "title": "Digital entry",
+      "description": "Use supported credentials to access the door."
+    },
+    {
+      "title": "User access",
+      "description": "Configure available access methods for users."
+    },
+    {
+      "title": "Lock management",
+      "description": "Manage the installed door lock."
+    },
+    {
+      "title": "Security functions",
+      "description": "Use available alerts and protections."
+    },
+    {
+      "title": "Access options",
+      "description": "Confirm supported entry methods for the exact model."
+    }
+  ],
+  "1home-server-knx": [
+    {
+      "title": "KNX integration",
+      "description": "Connect supported KNX devices to smart-home platforms."
+    },
+    {
+      "title": "Smart-home platforms",
+      "description": "Access compatible devices through supported platforms."
+    },
+    {
+      "title": "Local control",
+      "description": "Run supported home controls locally."
+    },
+    {
+      "title": "Device setup",
+      "description": "Discover supported KNX devices during setup."
+    },
+    {
+      "title": "Automation access",
+      "description": "Configure supported routines and remote access."
+    }
+  ],
+  "1home-server-ch": [
+    {
+      "title": "Crestron Home integration",
+      "description": "Bring compatible KNX devices into Crestron Home."
+    },
+    {
+      "title": "Local operation",
+      "description": "Control the integration locally."
+    },
+    {
+      "title": "Automation logic",
+      "description": "Create supported KNX automation routines."
+    },
+    {
+      "title": "KNX setup",
+      "description": "Configure compatible KNX devices and addresses."
+    },
+    {
+      "title": "Remote support",
+      "description": "Use optional remote access and ETS programming."
+    }
+  ]
+}

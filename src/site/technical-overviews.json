@@ -1,0 +1,944 @@
+{
+  "approved-moorgen-m18-series-smart-remote-control": [
+    {
+      "label": "Product name",
+      "value": "M18 Series – Smart Remote Control"
+    },
+    {
+      "label": "Brand",
+      "value": "Moorgen"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart remote control"
+    },
+    {
+      "label": "Model",
+      "value": "M18 Series"
+    },
+    {
+      "label": "Control interface",
+      "value": "Rotary and touch"
+    }
+  ],
+  "approved-moorgen-m50-series-8-key-smart-remote-control": [
+    {
+      "label": "Product name",
+      "value": "M50 Series – 8-Key Smart Remote Control"
+    },
+    {
+      "label": "Brand",
+      "value": "Moorgen"
+    },
+    {
+      "label": "Product type",
+      "value": "8-key smart remote control"
+    },
+    {
+      "label": "Model",
+      "value": "M50 Series"
+    },
+    {
+      "label": "Control interface",
+      "value": "8 keys"
+    }
+  ],
+  "approved-moorgen-m56-series-4-key-rotary-smart-remote-control": [
+    {
+      "label": "Product name",
+      "value": "M56 Series – 4-Key Rotary Smart Remote Control"
+    },
+    {
+      "label": "Brand",
+      "value": "Moorgen"
+    },
+    {
+      "label": "Product type",
+      "value": "4-key rotary smart remote control"
+    },
+    {
+      "label": "Model",
+      "value": "M56 Series"
+    },
+    {
+      "label": "Control interface",
+      "value": "4 keys and rotary control"
+    }
+  ],
+  "approved-moorgen-m78-series-crystal-rotary-smart-remote-control": [
+    {
+      "label": "Product name",
+      "value": "M78 Series – Crystal Smart Remote Control"
+    },
+    {
+      "label": "Brand",
+      "value": "Moorgen"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart remote control"
+    },
+    {
+      "label": "Model",
+      "value": "M78 Series"
+    }
+  ],
+  "approved-somfy-glydea-ultra-35e-rts-mic": [
+    {
+      "label": "Product name",
+      "value": "Glydea Ultra 35e RTS M IC"
+    },
+    {
+      "label": "Brand",
+      "value": "Somfy"
+    },
+    {
+      "label": "Product type",
+      "value": "Curtain motor"
+    },
+    {
+      "label": "System",
+      "value": "RTS wireless"
+    },
+    {
+      "label": "Maximum curtain weight",
+      "value": "35 kg"
+    },
+    {
+      "label": "Nominal torque",
+      "value": "0.6 Nm"
+    },
+    {
+      "label": "Protection rating",
+      "value": "IP30"
+    },
+    {
+      "label": "Operating temperature",
+      "value": "0 to +60 ?C"
+    },
+    {
+      "label": "Radio frequency",
+      "value": "433.42 MHz"
+    }
+  ],
+  "approved-somfy-designo-35-wt": [
+    {
+      "label": "Product name",
+      "value": "Designo 35 WT"
+    },
+    {
+      "label": "Brand",
+      "value": "Somfy"
+    },
+    {
+      "label": "Product type",
+      "value": "Window-covering motor"
+    },
+    {
+      "label": "Control interface",
+      "value": "Wired"
+    }
+  ],
+  "approved-mdt-jal-shutter-actuator": [
+    {
+      "label": "Product name",
+      "value": "JAL Shutter Actuator"
+    },
+    {
+      "label": "Brand",
+      "value": "MDT"
+    },
+    {
+      "label": "Product type",
+      "value": "Shutter actuator"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    }
+  ],
+  "approved-mdt-akd-320v-dimming-actuator": [
+    {
+      "label": "Product name",
+      "value": "AKD 320V Dimming Actuator"
+    },
+    {
+      "label": "Brand",
+      "value": "MDT"
+    },
+    {
+      "label": "Product type",
+      "value": "Dimming actuator"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    }
+  ],
+  "approved-mdt-dali-control-pro-64-gateway": [
+    {
+      "label": "Product name",
+      "value": "DALI Control PRO64 Gateway"
+    },
+    {
+      "label": "Brand",
+      "value": "MDT"
+    },
+    {
+      "label": "Product type",
+      "value": "DALI gateway"
+    },
+    {
+      "label": "System",
+      "value": "KNX / DALI / DALI-2"
+    },
+    {
+      "label": "Maximum control gear",
+      "value": "64"
+    },
+    {
+      "label": "DALI groups",
+      "value": "16"
+    },
+    {
+      "label": "Security",
+      "value": "KNX Data Secure"
+    }
+  ],
+  "approved-akubela-compact-rotary-control-panel": [
+    {
+      "label": "Product name",
+      "value": "Compact Rotary Control Panel"
+    },
+    {
+      "label": "Brand",
+      "value": "Akubela"
+    },
+    {
+      "label": "Product type",
+      "value": "Rotary control panel"
+    },
+    {
+      "label": "Control interface",
+      "value": "Rotary"
+    }
+  ],
+  "approved-akubela-desktop-smart-control-panel": [
+    {
+      "label": "Product name",
+      "value": "Desktop Smart Control Panel"
+    },
+    {
+      "label": "Brand",
+      "value": "Akubela"
+    },
+    {
+      "label": "Product type",
+      "value": "Desktop smart control panel"
+    },
+    {
+      "label": "Installation",
+      "value": "Desktop"
+    }
+  ],
+  "approved-akubela-premium-central-control-panel": [
+    {
+      "label": "Product name",
+      "value": "Premium Central Control Panel"
+    },
+    {
+      "label": "Brand",
+      "value": "Akubela"
+    },
+    {
+      "label": "Product type",
+      "value": "Central smart control panel"
+    }
+  ],
+  "approved-akubela-premium-rotary-control-panel": [
+    {
+      "label": "Product name",
+      "value": "Premium Rotary Control Panel"
+    },
+    {
+      "label": "Brand",
+      "value": "Akubela"
+    },
+    {
+      "label": "Product type",
+      "value": "Rotary control panel"
+    },
+    {
+      "label": "Control interface",
+      "value": "Rotary"
+    }
+  ],
+  "approved-akubela-touchscreen-keypad-panel": [
+    {
+      "label": "Product name",
+      "value": "Touchscreen Keypad Panel"
+    },
+    {
+      "label": "Brand",
+      "value": "Akubela"
+    },
+    {
+      "label": "Product type",
+      "value": "Touchscreen keypad panel"
+    },
+    {
+      "label": "Control interface",
+      "value": "Touchscreen"
+    }
+  ],
+  "approved-basalte-ellie": [
+    {
+      "label": "Product name",
+      "value": "Ellie"
+    },
+    {
+      "label": "Brand",
+      "value": "Basalte"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart-home touch display"
+    },
+    {
+      "label": "System",
+      "value": "Basalte Home"
+    },
+    {
+      "label": "Display",
+      "value": "5.5-inch Full HD touchscreen"
+    },
+    {
+      "label": "Supported functions",
+      "value": "Lighting, shades, climate, music and compatible communication"
+    }
+  ],
+  "approved-mdt-aurelio": [
+    {
+      "label": "Product name",
+      "value": "Aurelio"
+    },
+    {
+      "label": "Brand",
+      "value": "MDT"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart control panel"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    },
+    {
+      "label": "Control interface",
+      "value": "Touchscreen; variant dependent"
+    }
+  ],
+  "approved-mdt-glass-pushbutton-plus": [
+    {
+      "label": "Product name",
+      "value": "Glass Pushbutton Plus"
+    },
+    {
+      "label": "Brand",
+      "value": "MDT"
+    },
+    {
+      "label": "Product type",
+      "value": "Glass pushbutton"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    },
+    {
+      "label": "Sensor areas",
+      "value": "4 or 8, depending on variant"
+    },
+    {
+      "label": "Dimensions",
+      "value": "92 ? 92 mm (4-fold); 92 ? 163 mm (8-fold)"
+    }
+  ],
+  "approved-mdt-glass-room-temperature-controller": [
+    {
+      "label": "Product name",
+      "value": "Glass Room Temperature Controller"
+    },
+    {
+      "label": "Brand",
+      "value": "MDT"
+    },
+    {
+      "label": "Product type",
+      "value": "Room temperature controller"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    }
+  ],
+  "approved-moorgen-knx-smart-touch-s10": [
+    {
+      "label": "Product name",
+      "value": "KNX Smart Touch S10"
+    },
+    {
+      "label": "Brand",
+      "value": "Moorgen"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart touch control panel"
+    },
+    {
+      "label": "Control interface",
+      "value": "Touch interface"
+    }
+  ],
+  "approved-onetouch-ip-video-door-phone": [
+    {
+      "label": "Product name",
+      "value": "IP Video Door Phone"
+    },
+    {
+      "label": "Brand",
+      "value": "OneTouch"
+    },
+    {
+      "label": "Product type",
+      "value": "IP video door phone"
+    },
+    {
+      "label": "Application",
+      "value": "Visitor communication"
+    }
+  ],
+  "approved-onetouch-video-door-phone-kit": [
+    {
+      "label": "Product name",
+      "value": "Video Door Phone Kit"
+    },
+    {
+      "label": "Brand",
+      "value": "OneTouch"
+    },
+    {
+      "label": "Product type",
+      "value": "Video door phone kit"
+    },
+    {
+      "label": "Application",
+      "value": "Video door communication"
+    }
+  ],
+  "approved-onetouch-ot-630-smart-door-lock": [
+    {
+      "label": "Product name",
+      "value": "OT 630"
+    },
+    {
+      "label": "Brand",
+      "value": "OneTouch"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart digital door lock"
+    },
+    {
+      "label": "Model",
+      "value": "OT 630; variant to be confirmed"
+    },
+    {
+      "label": "Application",
+      "value": "Door access control"
+    }
+  ],
+  "approved-onetouch-ot-630-pro-smart-door-lock": [
+    {
+      "label": "Product name",
+      "value": "Smart Door Lock OT 630 Pro"
+    },
+    {
+      "label": "Brand",
+      "value": "OneTouch"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart digital door lock"
+    },
+    {
+      "label": "Model",
+      "value": "OT 630 Pro; variant to be confirmed"
+    },
+    {
+      "label": "Application",
+      "value": "Door access control"
+    }
+  ],
+  "approved-onetouch-digital-door-lock-ot-630": [
+    {
+      "label": "Product name",
+      "value": "Digital Door Lock OT 630"
+    },
+    {
+      "label": "Brand",
+      "value": "OneTouch"
+    },
+    {
+      "label": "Product type",
+      "value": "Digital door lock"
+    },
+    {
+      "label": "Model",
+      "value": "OT 630; variant to be confirmed"
+    },
+    {
+      "label": "Application",
+      "value": "Door access control"
+    }
+  ],
+  "1home-server-knx": [
+    {
+      "label": "Product name",
+      "value": "1Home Server KNX"
+    },
+    {
+      "label": "Brand",
+      "value": "1Home"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart-home integration server"
+    },
+    {
+      "label": "System",
+      "value": "KNX / Matter"
+    },
+    {
+      "label": "Matter bridge capacity",
+      "value": "Up to 90 devices"
+    },
+    {
+      "label": "Compatible platforms",
+      "value": "Apple Home, Google Home and Samsung SmartThings"
+    }
+  ],
+  "1home-server-ch": [
+    {
+      "label": "Product name",
+      "value": "1Home Server CH"
+    },
+    {
+      "label": "Brand",
+      "value": "1Home"
+    },
+    {
+      "label": "Product type",
+      "value": "KNX integration server"
+    },
+    {
+      "label": "System",
+      "value": "KNX / Crestron Home"
+    },
+    {
+      "label": "Bridged device capacity",
+      "value": "Up to 250 devices"
+    },
+    {
+      "label": "Remote access",
+      "value": "Optional"
+    },
+    {
+      "label": "ETS programming",
+      "value": "Remote programming supported"
+    }
+  ],
+  "approved-akubela-aura-series-smart-switch": [
+    {
+      "label": "Product name",
+      "value": "Aura Series Smart Switch"
+    },
+    {
+      "label": "Brand",
+      "value": "Akubela"
+    },
+    {
+      "label": "Product type",
+      "value": "KNX smart switch"
+    },
+    {
+      "label": "System",
+      "value": "KNX; other platforms via compatible HyPanel"
+    },
+    {
+      "label": "Design",
+      "value": "Modular switch and control modules"
+    },
+    {
+      "label": "Sensors",
+      "value": "Temperature, humidity and proximity; model-dependent"
+    },
+    {
+      "label": "Installation",
+      "value": "Slim backbox, screw-free design"
+    }
+  ],
+  "approved-basalte-chopin": [
+    {
+      "label": "Product name",
+      "value": "Chopin"
+    },
+    {
+      "label": "Brand",
+      "value": "Basalte"
+    },
+    {
+      "label": "Product type",
+      "value": "Mechanical smart keypad"
+    },
+    {
+      "label": "System",
+      "value": "KNX / Crestron"
+    },
+    {
+      "label": "Operation",
+      "value": "Mechanical levers"
+    },
+    {
+      "label": "Functions",
+      "value": "Compatible lighting, curtains and music"
+    },
+    {
+      "label": "Installation",
+      "value": "One- or two-gang EU wall box"
+    }
+  ],
+  "approved-basalte-deseo": [
+    {
+      "label": "Product name",
+      "value": "Deseo"
+    },
+    {
+      "label": "Brand",
+      "value": "Basalte"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart room controller / thermostat"
+    },
+    {
+      "label": "System",
+      "value": "KNX / Crestron"
+    },
+    {
+      "label": "Display",
+      "value": "Multicolour OLED"
+    },
+    {
+      "label": "Operation",
+      "value": "Touch and multitouch"
+    },
+    {
+      "label": "Sensors",
+      "value": "Integrated temperature sensor"
+    },
+    {
+      "label": "Installation",
+      "value": "1-gang EU wall box"
+    }
+  ],
+  "approved-basalte-fibonacci": [
+    {
+      "label": "Product name",
+      "value": "Fibonacci"
+    },
+    {
+      "label": "Brand",
+      "value": "Basalte"
+    },
+    {
+      "label": "Product type",
+      "value": "Touch-sensitive smart keypad"
+    },
+    {
+      "label": "System",
+      "value": "KNX / Crestron / Lutron"
+    },
+    {
+      "label": "Button configuration",
+      "value": "2 or 4 buttons"
+    },
+    {
+      "label": "Sensors",
+      "value": "Temperature and proximity sensors"
+    },
+    {
+      "label": "Features",
+      "value": "Multitouch and custom backlit labels"
+    },
+    {
+      "label": "Installation",
+      "value": "1-gang EU or US wall box"
+    }
+  ],
+  "approved-basalte-sentido": [
+    {
+      "label": "Product name",
+      "value": "Sentido"
+    },
+    {
+      "label": "Brand",
+      "value": "Basalte"
+    },
+    {
+      "label": "Product type",
+      "value": "Touch-sensitive design switch"
+    },
+    {
+      "label": "System",
+      "value": "KNX / Crestron / Lutron"
+    },
+    {
+      "label": "Button configuration",
+      "value": "2 or 4 buttons"
+    },
+    {
+      "label": "Functions",
+      "value": "Lighting, shades, scenes and music"
+    }
+  ],
+  "approved-mdt-pushbutton-light-55": [
+    {
+      "label": "Product name",
+      "value": "Pushbutton Light 55"
+    },
+    {
+      "label": "Brand",
+      "value": "MDT"
+    },
+    {
+      "label": "Product type",
+      "value": "KNX pushbutton"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    },
+    {
+      "label": "Operation",
+      "value": "Configurable single or paired buttons"
+    },
+    {
+      "label": "Functions",
+      "value": "Switching, dimming, shutters and scenes"
+    },
+    {
+      "label": "Status indication",
+      "value": "RGBW LEDs; variant-dependent"
+    }
+  ],
+  "approved-mdt-glass-pushbutton-ii": [
+    {
+      "label": "Product name",
+      "value": "Glass Pushbutton II"
+    },
+    {
+      "label": "Brand",
+      "value": "MDT"
+    },
+    {
+      "label": "Product type",
+      "value": "KNX glass pushbutton"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    },
+    {
+      "label": "Functions",
+      "value": "Lighting, shading and configured scenes"
+    },
+    {
+      "label": "Display and sensors",
+      "value": "Depend on selected model"
+    }
+  ],
+  "approved-moorgen-2-fold-metal-pushbutton-cover": [
+    {
+      "label": "Product name",
+      "value": "2-Fold Metal Pushbutton Cover"
+    },
+    {
+      "label": "Brand",
+      "value": "Moorgen"
+    },
+    {
+      "label": "Product type",
+      "value": "Pushbutton cover"
+    },
+    {
+      "label": "Button configuration",
+      "value": "2-fold"
+    },
+    {
+      "label": "Installation",
+      "value": "Compatible switch mechanism required"
+    }
+  ],
+  "approved-moorgen-smart-thermostat": [
+    {
+      "label": "Product name",
+      "value": "Smart Thermostat"
+    },
+    {
+      "label": "Brand",
+      "value": "Moorgen"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart thermostat / climate controller"
+    },
+    {
+      "label": "Application",
+      "value": "Indoor climate control"
+    },
+    {
+      "label": "Control interface",
+      "value": "Model-dependent"
+    }
+  ],
+  "approved-schneider-electric-unica-knx-pushbutton": [
+    {
+      "label": "Product name",
+      "value": "Unica KNX Pushbutton ? 6 Key Silver"
+    },
+    {
+      "label": "Brand",
+      "value": "Schneider Electric"
+    },
+    {
+      "label": "Product type",
+      "value": "KNX pushbutton"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    },
+    {
+      "label": "Button configuration",
+      "value": "6 operating keys"
+    },
+    {
+      "label": "Colour",
+      "value": "Silver"
+    },
+    {
+      "label": "Material",
+      "value": "Thermoplastic"
+    },
+    {
+      "label": "Status indication",
+      "value": "Backlit symbols and indicators"
+    }
+  ],
+  "approved-schneider-electric-unica-knx-thermostat-8-key-metallic-silver": [
+    {
+      "label": "Product name",
+      "value": "Unica KNX Thermostat ? 8 Key Metallic Silver"
+    },
+    {
+      "label": "Brand",
+      "value": "Schneider Electric"
+    },
+    {
+      "label": "Product type",
+      "value": "KNX pushbutton with thermostat"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    },
+    {
+      "label": "Button configuration",
+      "value": "8 operating keys"
+    },
+    {
+      "label": "Colour",
+      "value": "Metallic silver"
+    },
+    {
+      "label": "Display",
+      "value": "Temperature display"
+    },
+    {
+      "label": "Sensor",
+      "value": "Integrated temperature sensor"
+    },
+    {
+      "label": "HVAC support",
+      "value": "Fan coil, VRF, floor heating and ventilation"
+    }
+  ],
+  "approved-basalte-lisa": [
+    {
+      "label": "Product name",
+      "value": "Lisa"
+    },
+    {
+      "label": "Brand",
+      "value": "Basalte"
+    },
+    {
+      "label": "Product type",
+      "value": "Smart-home touch display"
+    },
+    {
+      "label": "System",
+      "value": "Basalte Home"
+    },
+    {
+      "label": "Display",
+      "value": "3.1-inch Full HD LCD touchscreen"
+    },
+    {
+      "label": "Functions",
+      "value": "Lighting, shades, scenes, climate and music"
+    },
+    {
+      "label": "Communication",
+      "value": "Compatible indoor and door communication"
+    }
+  ],
+  "ephesus-knx-room-controller-hvac": [
+    {
+      "label": "Product name",
+      "value": "EPHESUS KNX Room Controller & HVAC"
+    },
+    {
+      "label": "Brand",
+      "value": "Ephesus"
+    },
+    {
+      "label": "Product type",
+      "value": "KNX room controller"
+    },
+    {
+      "label": "System",
+      "value": "KNX"
+    },
+    {
+      "label": "Sensors",
+      "value": "Temperature, humidity and ambient light; model-dependent"
+    },
+    {
+      "label": "Application",
+      "value": "Room automation and HVAC control"
+    }
+  ]
+}

@@ -2,6 +2,9 @@
 import { ArrowDown, ArrowUpRight, Hand, Lightbulb, Monitor, Sun, Thermometer, Wind, Blinds, Power, Fan, Sparkles, Settings2 } from 'lucide-react';
 import { ContactCTA, Reveal } from './components';
 import SelectedFeatures from './SelectedFeatures';
+import TechnicalOverview from './TechnicalOverview';
+import technicalData from './technical-overviews.json';
+import './product-detail.css';
 import './ephesus.css';
 
 const features = [
@@ -34,6 +37,7 @@ export default function EphesusPage() {
   <section className="eph-section s-container"><Reveal><p className="eph-label">LED COLOUR OPTIONS</p><h2>A subtle detail, your choice.</h2><p className="eph-lead">Choose from three status LED colours.</p></Reveal><div className="eph-led-grid">{[['White','white'],['Blue','blue'],['Amber','amber']].map(([name,colour])=><div key={name}><span className={`eph-led eph-led--${colour}`} aria-hidden="true"/><h3>{name}</h3></div>)}</div><p className="eph-note">LED reference images will be added when available.</p></section>
   <section className="eph-overview eph-section"><div className="s-container eph-split"><Reveal><p className="eph-label">CUSTOMISATION</p><h2>Made personal to your space.</h2></Reveal><Reveal><p>Personalise the controller with laser engraving and text for a control interface tailored to your space. Ask our team about available button symbols and configurations.</p><Link className="eph-text-link" to="/contact?interest=EPHESUS%20KNX%20Room%20Controller">Discuss customisation <ArrowUpRight size={16}/></Link></Reveal></div></section>
   <section className="eph-section s-container"><Reveal><p className="eph-label">PRODUCT VARIANTS</p><h2>Find your configuration.</h2><p className="eph-lead">Finishes, colours and button configurations are available to discuss with our team. Product images and model details will be added when supplied.</p></Reveal></section>
+  <TechnicalOverview specifications={technicalData['ephesus-knx-room-controller-hvac']} />
   <ContactCTA to="/contact?interest=EPHESUS%20KNX%20Room%20Controller" />
  </article>;
 }
