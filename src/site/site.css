@@ -1003,7 +1003,7 @@ body .s-footer .s-footer-powered:focus-visible { color: var(--brand-white); text
  .s-product-mega { grid-template-columns:190px minmax(0,1fr) 190px; gap:20px; padding:18px; min-height:0; max-height:min(410px,calc(100vh - 115px)); }
  .s-mega-categories { padding-right:12px; gap:1px; }
  .s-header #s-main-nav .s-mega-categories button { padding:7px 8px; }
- .s-mega-products { max-height:165px; overflow-y:auto; }
+ .s-mega-products { max-height:none; overflow:visible; }
  .s-mega-image { position:relative; min-height:220px; }
  .s-mega-image img { max-height:260px; }
  .s-mega-image-note { position:absolute; bottom:8px; left:8px; right:8px; font-size:10px; color:#475369; background:rgba(255,255,255,.9); border-radius:5px; padding:4px; }
