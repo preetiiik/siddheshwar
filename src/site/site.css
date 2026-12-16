@@ -1213,7 +1213,6 @@ body .s-living-experience:before { left:auto; right:0; top:0; width:30%; height:
 }
 
 /* Team profiles */
-@media(min-width:1001px){.s-team-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .s-team-card{display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;font:inherit;cursor:pointer}
 .s-team-card:focus-visible{outline:2px solid var(--brand-navy);outline-offset:5px}
 .s-team-card-heading{display:flex;align-items:start;justify-content:space-between;gap:8px;margin-top:20px;font-size:19px;line-height:1.3;transition:color .3s}
