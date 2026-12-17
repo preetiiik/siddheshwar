@@ -1305,3 +1305,4 @@ body:has(.s-team-profile-page) .s-header.s-header--light-logo .s-logo:after{disp
 .s-footer-social a:hover{background:var(--brand-navy);border-color:var(--brand-navy)}
 .s-footer-social a[aria-label="Instagram"]:hover,.s-footer-social a[aria-label="Instagram"]:focus-visible{background:linear-gradient(135deg,#833ab4,#e1306c,#f77737,#fcaf45);border-color:transparent;color:#fff}
 .s-footer-bottom p,.s-footer-bottom button,.s-footer-bottom .s-footer-powered{font-size:13px}
+

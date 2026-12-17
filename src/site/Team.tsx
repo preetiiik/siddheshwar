@@ -1,3 +1,4 @@
+import { AboutLink } from './about-config';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowUpRight, Globe, Mail, MapPin, Phone, Share2, UserPlus, MessageCircle } from 'lucide-react';
 import { teamMembers } from './team-data';
@@ -21,7 +22,7 @@ function TeamProfile({ member }: { member: TeamMember }) {
       await navigator.clipboard.writeText(url.href).catch(() => {});
     }
   };
-  return <div className="s-team-profile-page"><Link className="s-team-back" to="/about#our-team">Back to our team</Link><article className="s-team-modal s-team-profile-card" aria-labelledby="team-modal-name">
+  return <div className="s-team-profile-page"><AboutLink className="s-team-back" to="/about#our-team">Back to our team</AboutLink><article className="s-team-modal s-team-profile-card" aria-labelledby="team-modal-name">
       <div className="s-profile-brand"><img src="/logo-f.png" alt="Siddheshwar Smart Technologies" /></div>
       <div className="s-profile-band" aria-hidden="true" />
       <div className="s-team-modal-content"><div className="s-team-modal-photo"><SiteImage src={member.image} alt={member.name} width={600} height={700} /></div>
@@ -39,7 +40,7 @@ function TeamProfile({ member }: { member: TeamMember }) {
 export function TeamProfilePage() {
   const { memberId } = useParams();
   const member = teamMembers.find(person => person.id === memberId);
-  if (!member) return <section className="s-container s-not-found"><h1>Team member not found.</h1><Link className="s-action" to="/about#our-team">Meet our team</Link></section>;
+  if (!member) return <section className="s-container s-not-found"><h1>Team member not found.</h1><AboutLink className="s-action" to="/about#our-team">Meet our team</AboutLink></section>;
   return <TeamProfile member={member} />;
 }
 
