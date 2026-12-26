@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 from PIL import Image, ImageOps
 
+import utils.transport
+import utils.session
 root = Path(__file__).resolve().parents[1]
 folder = root / 'public/hero'
 mapping = {
